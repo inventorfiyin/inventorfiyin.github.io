@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site">
@@ -34,50 +35,79 @@
 </header>
 
 <main id="main">
-<div class="hero" id="top">
+<section class="hero" id="top">
   <div class="wrap">
-    <div class="reveal is-visible">
-      <p class="status">Seeking Summer 2027 Engineering Internships (UK, Taiwan, Europe &amp; Visa-Sponsored)</p>
-      <h1>Akinyemi Fiyinfoluwa</h1>
-      <p class="role">Embedded Systems, Automotive &amp; IoT Engineer</p>
-      <p class="lead">I am an Electrical and Electronics Engineering undergraduate bridging physical circuit design, STM32/ESP32 firmware, CAN-FD automotive telemetry, and full-stack Python automation for fault-tolerant systems.</p>
-      <div class="actions">
-        <a class="btn primary" href="#projects">View projects</a>
-        <a class="btn" href="assets/resume/resume2.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
-        <a class="btn" href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a class="btn" href="#contact">Get in touch</a>
+    <div class="hero-grid">
+      <div>
+        <p class="status hero-stagger d1">Seeking Summer 2027 Engineering Internships · UK, Taiwan, Europe &amp; Visa-Sponsored</p>
+        <h1 class="hero-stagger d2">Akinyemi<br>Fiyinfoluwa</h1>
+        <p class="role hero-stagger d3">Embedded Systems, Automotive &amp; IoT Engineer</p>
+        <p class="lead hero-stagger d3">Electrical &amp; Electronics Engineering undergraduate bridging KiCad power electronics, STM32/ESP32 firmware, CAN-FD automotive telemetry, and full-stack Python automation.</p>
+        <div class="actions hero-stagger d4">
+          <a class="btn primary" href="#projects">Explore Projects</a>
+          <a class="btn" href="assets/resume/resume2.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
+          <a class="btn" href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
       </div>
-      <dl class="spec">
-        <div><dt>Studying</dt><dd>B.Eng. Electrical &amp; Electronics Engineering, Covenant University (2023–2028)</dd></div>
-        <div><dt>Focus</dt><dd>Embedded firmware (STM32G4/ESP32), KiCad PCB, CAN-FD, power electronics</dd></div>
-        <div><dt>Latest role</dt><dd>IoT Engineering Intern, Uno Telos Nigeria</dd></div>
-        <div><dt>Deployed</dt><dd>Telemetry across 12+ commercial &amp; industrial client sites</dd></div>
-        <div><dt>Automation</dt><dd>1,700+ endpoints audited in under 15 seconds (95% faster)</dd></div>
-        <div><dt>Led</dt><dd>80+ member electrical &amp; live broadcast technical crew</dd></div>
-      </dl>
+      <div class="hero-media hero-stagger d3">
+        <img src="assets/img/profile.jpg" width="480" height="600" alt="Portrait of Akinyemi Fiyinfoluwa">
+      </div>
     </div>
-    <div class="hero-media reveal is-visible">
-      <img src="assets/img/profile.jpg" width="480" height="600" alt="Portrait of Akinyemi Fiyinfoluwa">
+
+    <div class="kpi-grid hero-stagger d4">
+      <div class="kpi">
+        <div class="kpi-label">Field Deployment</div>
+        <div class="kpi-val">12+ Sites</div>
+        <div class="kpi-sub">Commercial &amp; industrial telemetry</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Automation Speed</div>
+        <div class="kpi-val">1,700+ / 15s</div>
+        <div class="kpi-sub">95% faster DNSBL auditing</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Leadership Scale</div>
+        <div class="kpi-val">80+ Crew</div>
+        <div class="kpi-sub">High-voltage &amp; DMX broadcast ops</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Degree Track</div>
+        <div class="kpi-val">B.Eng. EEE</div>
+        <div class="kpi-sub">Covenant University (2023–2028)</div>
+      </div>
     </div>
   </div>
-</div>
+</section>
 
 <section class="block" id="about">
   <div class="wrap">
-    <h2>About</h2>
-    <div class="body reveal">
-      <p>I am passionate about embedded systems, IoT, electronics, PCB design, robotics and software automation. I like turning ideas into working systems—from 4-layer KiCad boards and CAN-FD telemetry to full-stack web portals and AI-assisted developer tooling.</p>
-      <h3>B.Eng. Electrical and Electronics Engineering</h3>
-      <p class="meta">Covenant University, 2023 to 2028 (expected)</p>
-      <p>Core focus: embedded systems, circuit analysis, signal processing, power electronics and computer architecture.</p>
+    <div class="sec-head reveal">
+      <div class="sec-title-wrap">
+        <span class="sec-num">01 / Overview</span>
+        <h2>Engineering Profile</h2>
+      </div>
+      <p class="sec-desc">From 4-layer KiCad boards and CAN-FD telemetry to full-stack web portals and AI-assisted automation.</p>
     </div>
+    <dl class="spec reveal">
+      <div><dt>Degree</dt><dd>B.Eng. Electrical &amp; Electronics Engineering, Covenant University (2023–2028 expected)</dd></div>
+      <div><dt>Core Focus</dt><dd>Embedded firmware (STM32G4/ESP32), KiCad power PCB, CAN-FD, full-stack Python automation</dd></div>
+      <div><dt>Latest Role</dt><dd>IoT Engineering Intern, Uno Telos Nigeria (Jul 2026 – Sep 2026)</dd></div>
+      <div><dt>Coursework</dt><dd>Embedded Computing, Microprocessor Systems, Control Systems, Power Electronics, Signals &amp; Systems</dd></div>
+    </dl>
   </div>
 </section>
 
 <section class="block" id="skills">
   <div class="wrap">
-    <h2>Technical skills</h2>
-    <div class="body skills">
+    <div class="sec-head reveal">
+      <div class="sec-title-wrap">
+        <span class="sec-num">02 / Capabilities</span>
+        <h2>Technical Matrix</h2>
+      </div>
+      <p class="sec-desc">Hardware, embedded firmware, software automation, and lab instrumentation.</p>
+    </div>
+    <div class="skills">
       <div class="reveal">
         <h3>Hardware &amp; Power PCB</h3>
         <ul>
@@ -124,271 +154,280 @@
 
 <section class="block" id="projects">
   <div class="wrap">
-    <h2>Projects</h2>
-    <div class="body">
-      <div class="db-bar">
-        <div class="filters" role="group" aria-label="Filter projects">
-          <button type="button" data-filter="All" aria-pressed="true">All</button>
-          <button type="button" data-filter="Embedded and firmware" aria-pressed="false">Embedded and firmware</button>
-          <button type="button" data-filter="PCB and hardware" aria-pressed="false">PCB and hardware</button>
-          <button type="button" data-filter="Software and automation" aria-pressed="false">Software and automation</button>
-        </div>
+    <div class="sec-head reveal">
+      <div class="sec-title-wrap">
+        <span class="sec-num">03 / Selected Work</span>
+        <h2>Projects Database</h2>
+      </div>
+      <p class="sec-desc">Filter by engineering domain. Live deployments and source links attached to each build.</p>
+    </div>
+
+    <div class="db-bar reveal">
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="All" aria-pressed="true">All</button>
+        <button type="button" data-filter="Embedded and firmware" aria-pressed="false">Embedded and firmware</button>
+        <button type="button" data-filter="PCB and hardware" aria-pressed="false">PCB and hardware</button>
+        <button type="button" data-filter="Software and automation" aria-pressed="false">Software and automation</button>
+      </div>
+      <div class="db-right">
         <span class="db-count" id="projectCount">Showing 10 of 10</span>
       </div>
+    </div>
 
-      <div class="project-grid">
-        <article class="item project featured reveal" data-cat="Embedded and firmware|PCB and hardware">
-          <div class="proj-head">
-            <h3>BusGuard: Isolated DC-Bus Telemetry &amp; Protection Node</h3>
-            <span class="badge">Flagship · KiCad</span>
-          </div>
-          <p class="meta">Automotive &amp; power electronics · Hardware design</p>
-          <p>A 9–36 V, 10 A inline smart DC feeder protection and telemetry node built around an STM32G474RET6 (Cortex-M4F) with CAN-FD, ideal-diode reverse-polarity blocking, and 20-bit Kelvin-sensed power monitoring.</p>
-          <ul class="tags"><li>STM32G4</li><li>KiCad</li><li>INA229-Q1</li><li>CAN-FD</li><li>Power Electronics</li></ul>
-          <details>
-            <summary>Specs and architecture</summary>
-            <dl class="specs">
-              <div><dt>Protection</dt><dd>LM74700-Q1 ideal diode, TVS clamping, LM5069 hot-swap (UV/OV)</dd></div>
-              <div><dt>MCU &amp; Power</dt><dd>STM32G474RET6 (Cortex-M4F), LM5164-Q1 100 V buck, low-noise 3.3 V LDO</dd></div>
-              <div><dt>Telemetry</dt><dd>INA229-Q1 20-bit power monitor, 4-terminal 2 m&Omega; Kelvin shunt</dd></div>
-              <div><dt>Thermal</dt><dd>4 ratiometric NTC thermal channels, hardware watchdog</dd></div>
-              <div><dt>Bus</dt><dd>CAN-FD (ISO 11898) fault-safe load-control logic</dd></div>
-            </dl>
-            <p>Architected in KiCad for automotive and industrial DC feeder protection, pairing precision analog front-end measurement with deterministic hardware fault isolation.</p>
-          </details>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </article>
+    <div class="project-grid">
+      <article class="item project featured reveal" data-cat="Embedded and firmware|PCB and hardware">
+        <div class="proj-head">
+          <h3>BusGuard: Isolated DC-Bus Telemetry &amp; Protection Node</h3>
+          <span class="badge flagship">Flagship · KiCad</span>
+        </div>
+        <p class="meta">Automotive &amp; power electronics · Hardware architecture</p>
+        <p>A 9–36 V, 10 A inline smart DC feeder protection and telemetry node built around an STM32G474RET6 (Cortex-M4F) with CAN-FD, ideal-diode reverse-polarity blocking, and 20-bit Kelvin-sensed power monitoring.</p>
+        <ul class="tags"><li>STM32G4</li><li>KiCad</li><li>INA229-Q1</li><li>CAN-FD</li><li>Power Electronics</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Protection</dt><dd>LM74700-Q1 ideal diode, TVS clamping, LM5069 hot-swap (UV/OV)</dd></div>
+            <div><dt>MCU &amp; Power</dt><dd>STM32G474RET6 (Cortex-M4F), LM5164-Q1 100 V buck, low-noise 3.3 V LDO</dd></div>
+            <div><dt>Telemetry</dt><dd>INA229-Q1 20-bit power monitor, 4-terminal 2 m&Omega; Kelvin shunt</dd></div>
+            <div><dt>Thermal</dt><dd>4 ratiometric NTC thermal channels, hardware watchdog</dd></div>
+            <div><dt>Bus</dt><dd>CAN-FD (ISO 11898) fault-safe load-control logic</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
 
-        <article class="item project reveal" data-cat="Software and automation">
-          <div class="proj-head">
-            <h3>Abundant Pleasure Store — FanMilk Wholesale Agent Portal</h3>
-            <span class="badge">Built</span>
-          </div>
-          <p class="meta">Full-stack e-commerce &amp; B2B automation</p>
-          <p>Official wholesale ordering portal for FanMilk Nigeria's registered distributor (Abundant Pleasure), enabling agents to order by pieces or bags/cartons at Agent Price + VAT with direct bank transfer verification and downloadable PDF receipts.</p>
-          <ul class="tags"><li>Python</li><li>SQLite / Turso</li><li>HTML/CSS/JS</li><li>Vercel</li><li>PDF Receipts</li></ul>
-          <details>
-            <summary>Specs and architecture</summary>
-            <dl class="specs">
-              <div><dt>Backend</dt><dd>Python serverless API with Turso/SQLite &amp; atomic stock updates</dd></div>
-              <div><dt>Security</dt><dd>Scrypt password hashing, rate limiting, CSP &amp; IDOR protection</dd></div>
-              <div><dt>Operations</dt><dd>Live order tracking, admin portal, automated PDF receipts</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="proj-link" href="https://abundant-pleasure-fan-milk-agent-po.vercel.app/" target="_blank" rel="noopener noreferrer">Live Site (Vercel) ↗</a>
-            <a class="proj-link" href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </article>
+      <article class="item project reveal" data-cat="Software and automation">
+        <div class="proj-head">
+          <h3>Abundant Pleasure Store — FanMilk Wholesale Agent Portal</h3>
+          <span class="badge">Built</span>
+        </div>
+        <p class="meta">Full-stack e-commerce &amp; B2B automation</p>
+        <p>Official wholesale ordering portal for FanMilk Nigeria's registered distributor (Abundant Pleasure), enabling agents to order by pieces or bags/cartons at Agent Price + VAT with direct bank transfer verification and downloadable PDF receipts.</p>
+        <ul class="tags"><li>Python</li><li>SQLite / Turso</li><li>HTML/CSS/JS</li><li>Vercel</li><li>PDF Receipts</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Backend</dt><dd>Python serverless API with Turso/SQLite &amp; atomic stock updates</dd></div>
+            <div><dt>Security</dt><dd>Scrypt password hashing, rate limiting, CSP &amp; IDOR protection</dd></div>
+            <div><dt>Operations</dt><dd>Live order tracking, admin portal, automated PDF receipts</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link live" href="https://abundant-pleasure-fan-milk-agent-po.vercel.app/" target="_blank" rel="noopener noreferrer">Live Site (Vercel) ↗</a>
+          <a class="proj-link" href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
 
-        <article class="item project reveal" data-cat="Software and automation">
-          <div class="proj-head">
-            <h3>InternPilot AI — Internship Discovery &amp; CV Tailoring Bot</h3>
-            <span class="badge">Built</span>
-          </div>
-          <p class="meta">AI automation &amp; career workflow</p>
-          <p>Multi-user Python + Streamlit bot that discovers internships across Greenhouse, Lever, Ashby, and job APIs, scores acceptance likelihood with Gemini AI, tailors CVs to pass ATS checks, generates clean PDFs, and sends personalized outreach.</p>
-          <ul class="tags"><li>Python</li><li>Streamlit</li><li>Gemini AI</li><li>ATS Engine</li><li>SMTP</li></ul>
-          <details>
-            <summary>Specs and architecture</summary>
-            <dl class="specs">
-              <div><dt>Discovery</dt><dd>ATS board scrapers (Greenhouse, Lever, Ashby) + JSearch/Adzuna APIs</dd></div>
-              <div><dt>AI &amp; ATS</dt><dd>Gemini likelihood scoring + whole-word ATS keyword tailoring</dd></div>
-              <div><dt>Output</dt><dd>Session-isolated PDF resume builder &amp; dry-run/live SMTP outreach</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="proj-link" href="https://internpilot-ai.streamlit.app/" target="_blank" rel="noopener noreferrer">Live App (Streamlit) ↗</a>
-            <a class="proj-link" href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </article>
+      <article class="item project reveal" data-cat="Software and automation">
+        <div class="proj-head">
+          <h3>InternPilot AI — Internship Discovery &amp; CV Tailoring Bot</h3>
+          <span class="badge">Built</span>
+        </div>
+        <p class="meta">AI automation &amp; career workflow</p>
+        <p>Multi-user Python + Streamlit bot that discovers internships across Greenhouse, Lever, Ashby, and job APIs, scores acceptance likelihood with Gemini AI, tailors CVs to pass ATS checks, generates clean PDFs, and sends personalized outreach.</p>
+        <ul class="tags"><li>Python</li><li>Streamlit</li><li>Gemini AI</li><li>ATS Engine</li><li>SMTP</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Discovery</dt><dd>ATS board scrapers (Greenhouse, Lever, Ashby) + JSearch/Adzuna APIs</dd></div>
+            <div><dt>AI &amp; ATS</dt><dd>Gemini likelihood scoring + whole-word ATS keyword tailoring</dd></div>
+            <div><dt>Output</dt><dd>Session-isolated PDF resume builder &amp; dry-run/live SMTP outreach</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link live" href="https://internpilot-ai.streamlit.app/" target="_blank" rel="noopener noreferrer">Live App (Streamlit) ↗</a>
+          <a class="proj-link" href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
 
-        <article class="item project reveal" data-cat="Embedded and firmware|PCB and hardware">
-          <img src="assets/img/project1.png" width="960" height="540" alt="Power Sentry Smart Plug (CU-PowerSentry) preview" loading="lazy">
-          <div class="proj-head">
-            <h3>CU-PowerSentry: Smart Energy Telemetry &amp; Protection System</h3>
-            <span class="badge">Built</span>
-          </div>
-          <p class="meta">Embedded hardware and IoT</p>
-          <p>An ESP32 smart plug that measures 230V AC mains voltage and current in real time, switches a relay, and cuts power automatically on over-current.</p>
-          <ul class="tags"><li>ESP32</li><li>KiCad</li><li>C++</li><li>FreeCAD</li></ul>
-          <details>
-            <summary>Specs and architecture</summary>
-            <dl class="specs">
-              <div><dt>Board</dt><dd>Custom 2-layer PCB in KiCad</dd></div>
-              <div><dt>Sensing</dt><dd>SCT-013 current, ZMPT101B voltage</dd></div>
-              <div><dt>Power</dt><dd>HLK-PM01 and AMS1117 regulation</dd></div>
-              <div><dt>Protection</dt><dd>MOV surge suppression, optocoupled relay</dd></div>
-              <div><dt>Layout</dt><dd>Dedicated RF keep-out zones</dd></div>
-            </dl>
-            <p>The ESP32 computes RMS active power in firmware. When current passes the set limit, the relay trips to protect the connected appliance. Mains-side and logic-side sections are kept separate on the board.</p>
-          </details>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </article>
+      <article class="item project reveal" data-cat="Embedded and firmware|PCB and hardware">
+        <div class="proj-thumb"><img src="assets/img/project1.png" width="960" height="540" alt="Power Sentry Smart Plug (CU-PowerSentry) preview" loading="lazy"></div>
+        <div class="proj-head">
+          <h3>CU-PowerSentry: Smart Energy Telemetry &amp; Protection</h3>
+          <span class="badge">Built</span>
+        </div>
+        <p class="meta">Embedded hardware and IoT</p>
+        <p>An ESP32 smart plug that measures 230V AC mains voltage and current in real time, switches a relay, and cuts power automatically on over-current.</p>
+        <ul class="tags"><li>ESP32</li><li>KiCad</li><li>C++</li><li>FreeCAD</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Board</dt><dd>Custom 2-layer PCB in KiCad</dd></div>
+            <div><dt>Sensing</dt><dd>SCT-013 current, ZMPT101B voltage</dd></div>
+            <div><dt>Power</dt><dd>HLK-PM01 and AMS1117 regulation</dd></div>
+            <div><dt>Protection</dt><dd>MOV surge suppression, optocoupled relay</dd></div>
+            <div><dt>Layout</dt><dd>Dedicated RF keep-out zones</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
 
-        <article class="item project reveal" data-cat="Software and automation">
-          <img src="assets/img/project2.png" width="960" height="540" alt="Autonomous Vehicle Kinematics &amp; Battery SoC Simulator preview" loading="lazy">
-          <div class="proj-head">
-            <h3>Autonomous Vehicle Kinematics &amp; Battery SoC Simulator</h3>
-            <span class="badge">Built</span>
-          </div>
-          <p class="meta">Simulation and automotive controls</p>
-          <p>A Python simulation engine combining non-holonomic bicycle kinematics, global A* grid search, Stanley path-tracking, and an electrochemical multi-cell Li-ion Coulomb-counting State-of-Charge (SoC) model.</p>
-          <ul class="tags"><li>Python</li><li>NumPy</li><li>SciPy</li><li>Matplotlib</li></ul>
-          <details>
-            <summary>Specs and architecture</summary>
-            <dl class="specs">
-              <div><dt>Model</dt><dd>Non-holonomic bicycle kinematics</dd></div>
-              <div><dt>Planning</dt><dd>Global A* grid planner</dd></div>
-              <div><dt>Control</dt><dd>Stanley path-tracking controller</dd></div>
-              <div><dt>Battery</dt><dd>Multi-cell Li-ion, Coulomb-counting SoC with R_int drops</dd></div>
-              <div><dt>Accuracy</dt><dd>Verified within 2% margin of error against experimental data</dd></div>
-            </dl>
-            <p>Accounts for internal resistance (R_int) voltage drops across varying C-rate loads and generates automated 2D tracking animations and cell discharge curve diagnostics.</p>
-          </details>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </article>
+      <article class="item project reveal" data-cat="Software and automation">
+        <div class="proj-thumb"><img src="assets/img/project2.png" width="960" height="540" alt="Autonomous Vehicle Kinematics &amp; Battery SoC Simulator preview" loading="lazy"></div>
+        <div class="proj-head">
+          <h3>Autonomous Vehicle Kinematics &amp; Battery SoC Simulator</h3>
+          <span class="badge">Built</span>
+        </div>
+        <p class="meta">Simulation and automotive controls</p>
+        <p>A Python simulation engine combining non-holonomic bicycle kinematics, global A* grid search, Stanley path-tracking, and an electrochemical multi-cell Li-ion Coulomb-counting State-of-Charge (SoC) model.</p>
+        <ul class="tags"><li>Python</li><li>NumPy</li><li>SciPy</li><li>Matplotlib</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Model</dt><dd>Non-holonomic bicycle kinematics</dd></div>
+            <div><dt>Planning</dt><dd>Global A* grid planner</dd></div>
+            <div><dt>Control</dt><dd>Stanley path-tracking controller</dd></div>
+            <div><dt>Battery</dt><dd>Multi-cell Li-ion, Coulomb-counting SoC with R_int drops</dd></div>
+            <div><dt>Accuracy</dt><dd>Verified within 2% margin of error against experimental data</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
 
-        <article class="item project reveal" data-cat="Software and automation|Embedded and firmware">
-          <div class="proj-head">
-            <h3>Art-Net / DMX512-to-CAN Bus Telemetry &amp; Power Bridge</h3>
-            <span class="badge">Built</span>
-          </div>
-          <p class="meta">Protocol bridge &amp; electro-thermal simulation</p>
-          <p>A pure-Python asyncio Art-Net 4 (OpDmx) sniffer, 3-phase stage power &amp; triac thermal simulator, and deterministic CAN bus / Modbus RTU bridge with a live 20–30 Hz WebSocket engineering dashboard.</p>
-          <ul class="tags"><li>Python 3.12</li><li>Asyncio</li><li>FastAPI</li><li>WebSockets</li><li>python-can</li></ul>
-          <details>
-            <summary>Specs and architecture</summary>
-            <dl class="specs">
-              <div><dt>Protocols</dt><dd>Art-Net 4 UDP (port 6454) to 11/29-bit CAN frames &amp; Modbus RTU</dd></div>
-              <div><dt>Physics</dt><dd>512-channel load model, RMS phase/neutral currents, triac T_j thermal trip</dd></div>
-              <div><dt>Dashboard</dt><dd>20–30 Hz WebSocket telemetry stream, DMX heatmap &amp; fault injection</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </article>
+      <article class="item project reveal" data-cat="Software and automation|Embedded and firmware">
+        <div class="proj-head">
+          <h3>Art-Net / DMX512-to-CAN Bus Telemetry &amp; Power Bridge</h3>
+          <span class="badge">Built</span>
+        </div>
+        <p class="meta">Protocol bridge &amp; electro-thermal simulation</p>
+        <p>A pure-Python asyncio Art-Net 4 (OpDmx) sniffer, 3-phase stage power &amp; triac thermal simulator, and deterministic CAN bus / Modbus RTU bridge with a live 20–30 Hz WebSocket engineering dashboard.</p>
+        <ul class="tags"><li>Python 3.12</li><li>Asyncio</li><li>FastAPI</li><li>WebSockets</li><li>python-can</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Protocols</dt><dd>Art-Net 4 UDP (port 6454) to 11/29-bit CAN frames &amp; Modbus RTU</dd></div>
+            <div><dt>Physics</dt><dd>512-channel load model, RMS phase/neutral currents, triac T_j thermal trip</dd></div>
+            <div><dt>Dashboard</dt><dd>20–30 Hz WebSocket telemetry stream, DMX heatmap &amp; fault injection</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
 
-        <article class="item project reveal" data-cat="Software and automation">
-          <img src="assets/img/project3.png" width="960" height="540" alt="Threat Intelligence Scanner preview" loading="lazy">
-          <div class="proj-head">
-            <h3>Threat Intelligence Scanner</h3>
-            <span class="badge">Built</span>
-          </div>
-          <p class="meta">Automation and network security</p>
-          <p>A multi-threaded Python scanner that checks 1,700+ IP addresses against Spamhaus ZEN in under 15 seconds and separates active exploit hosts from policy ranges.</p>
-          <ul class="tags"><li>Python</li><li>Sockets</li><li>Multithreading</li><li>DNSBL</li></ul>
-          <details>
-            <summary>Specs and architecture</summary>
-            <dl class="specs">
-              <div><dt>Scale</dt><dd>1,700+ IP addresses</dd></div>
-              <div><dt>Run time</dt><dd>Under 15 seconds (95% faster than manual checks)</dd></div>
-              <div><dt>Source</dt><dd>Spamhaus ZEN (XBL, SBL, PBL)</dd></div>
-              <div><dt>Resilience</dt><dd>Retry with exponential backoff on rate limits</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a class="proj-link" href="assets/code/spamhaus.py" download>Download script ↓</a>
-          </div>
-        </article>
+      <article class="item project reveal" data-cat="Software and automation">
+        <div class="proj-thumb"><img src="assets/img/project3.png" width="960" height="540" alt="Threat Intelligence Scanner preview" loading="lazy"></div>
+        <div class="proj-head">
+          <h3>Threat Intelligence Scanner</h3>
+          <span class="badge">Built</span>
+        </div>
+        <p class="meta">Automation and network security</p>
+        <p>A multi-threaded Python scanner that checks 1,700+ IP addresses against Spamhaus ZEN in under 15 seconds and separates active exploit hosts from policy ranges.</p>
+        <ul class="tags"><li>Python</li><li>Sockets</li><li>Multithreading</li><li>DNSBL</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Scale</dt><dd>1,700+ IP addresses</dd></div>
+            <div><dt>Run time</dt><dd>Under 15 seconds (95% faster than manual checks)</dd></div>
+            <div><dt>Source</dt><dd>Spamhaus ZEN (XBL, SBL, PBL)</dd></div>
+            <div><dt>Resilience</dt><dd>Retry with exponential backoff on rate limits</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="proj-link" href="assets/code/spamhaus.py" download>Download script ↓</a>
+        </div>
+      </article>
 
-        <article class="item project reveal" data-cat="Embedded and firmware|PCB and hardware">
-          <div class="proj-head">
-            <h3>Automotive CAN-FD Telemetry Node</h3>
-            <span class="badge design">In Design</span>
-          </div>
-          <p class="meta">Embedded hardware</p>
-          <p>A vehicle telemetry node that reads CAN-FD traffic and reports it wirelessly, built around an ESP32-S3 with a 4-layer PCB and FreeCAD enclosure.</p>
-          <ul class="tags"><li>ESP32-S3</li><li>CAN-FD</li><li>KiCad</li><li>FreeCAD</li></ul>
-          <details>
-            <summary>Specs and architecture</summary>
-            <dl class="specs">
-              <div><dt>Board</dt><dd>4-layer PCB in KiCad</dd></div>
-              <div><dt>MCU</dt><dd>ESP32-S3</dd></div>
-              <div><dt>Bus</dt><dd>CAN-FD, differential transceiver</dd></div>
-              <div><dt>Protection</dt><dd>TVS surge protection</dd></div>
-              <div><dt>Enclosure</dt><dd>3D-printed, modeled in FreeCAD</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </article>
+      <article class="item project reveal" data-cat="Embedded and firmware|PCB and hardware">
+        <div class="proj-head">
+          <h3>Automotive CAN-FD Telemetry Node</h3>
+          <span class="badge design">In Design</span>
+        </div>
+        <p class="meta">Embedded hardware</p>
+        <p>A vehicle telemetry node that reads CAN-FD traffic and reports it wirelessly, built around an ESP32-S3 with a 4-layer PCB and FreeCAD enclosure.</p>
+        <ul class="tags"><li>ESP32-S3</li><li>CAN-FD</li><li>KiCad</li><li>FreeCAD</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Board</dt><dd>4-layer PCB in KiCad</dd></div>
+            <div><dt>MCU</dt><dd>ESP32-S3</dd></div>
+            <div><dt>Bus</dt><dd>CAN-FD, differential transceiver</dd></div>
+            <div><dt>Protection</dt><dd>TVS surge protection</dd></div>
+            <div><dt>Enclosure</dt><dd>3D-printed, modeled in FreeCAD</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
 
-        <article class="item project reveal" data-cat="PCB and hardware|Embedded and firmware">
-          <div class="proj-head">
-            <h3>Industrial Fuel Consumption Telemetry</h3>
-            <span class="badge">Deployed</span>
-          </div>
-          <p class="meta">Industrial IoT · Field deployment</p>
-          <p>Remote telemetry units that track fuel level and consumption at 5+ diesel generator plants. Built and commissioned with an engineering team.</p>
-          <ul class="tags"><li>Level transducers</li><li>Relays</li><li>IoT gateways</li><li>DIN-rail</li></ul>
-          <details>
-            <summary>Specs and architecture</summary>
-            <dl class="specs">
-              <div><dt>Sites</dt><dd>5+ diesel generator plants</dd></div>
-              <div><dt>Inputs</dt><dd>Submersible level transducers</dd></div>
-              <div><dt>Control</dt><dd>Industrial relays, cellular IoT gateways</dd></div>
-              <div><dt>Packaging</dt><dd>Custom DIN-rail enclosures</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </article>
+      <article class="item project reveal" data-cat="PCB and hardware|Embedded and firmware">
+        <div class="proj-head">
+          <h3>Industrial Fuel Consumption Telemetry</h3>
+          <span class="badge">Deployed</span>
+        </div>
+        <p class="meta">Industrial IoT · Field deployment</p>
+        <p>Remote telemetry units that track fuel level and consumption at 5+ diesel generator plants. Built and commissioned with an engineering team.</p>
+        <ul class="tags"><li>Level transducers</li><li>Relays</li><li>IoT gateways</li><li>DIN-rail</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Sites</dt><dd>5+ diesel generator plants</dd></div>
+            <div><dt>Inputs</dt><dd>Submersible level transducers</dd></div>
+            <div><dt>Control</dt><dd>Industrial relays, cellular IoT gateways</dd></div>
+            <div><dt>Packaging</dt><dd>Custom DIN-rail enclosures</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
 
-        <article class="item project reveal" data-cat="Software and automation|Embedded and firmware">
-          <div class="proj-head">
-            <h3>N.O.V.A. Workstation Telemetry Assistant</h3>
-            <span class="badge">Built</span>
-          </div>
-          <p class="meta">Edge automation</p>
-          <p>A local async agent that monitors workstation hardware health and runs tasks over bi-directional WebSockets, with a local Ollama LLM for command parsing.</p>
-          <ul class="tags"><li>Python</li><li>FastAPI</li><li>WebSockets</li><li>OpenCV</li><li>Ollama</li></ul>
-          <details>
-            <summary>Specs and architecture</summary>
-            <dl class="specs">
-              <div><dt>Backend</dt><dd>Async FastAPI service</dd></div>
-              <div><dt>Transport</dt><dd>WebSockets, bi-directional</dd></div>
-              <div><dt>Vision</dt><dd>OpenCV triggers</dd></div>
-              <div><dt>Language model</dt><dd>Local Ollama</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </article>
-      </div>
+      <article class="item project reveal" data-cat="Software and automation|Embedded and firmware">
+        <div class="proj-head">
+          <h3>N.O.V.A. Workstation Telemetry Assistant</h3>
+          <span class="badge">Built</span>
+        </div>
+        <p class="meta">Edge automation</p>
+        <p>A local async agent that monitors workstation hardware health and runs tasks over bi-directional WebSockets, with a local Ollama LLM for command parsing.</p>
+        <ul class="tags"><li>Python</li><li>FastAPI</li><li>WebSockets</li><li>OpenCV</li><li>Ollama</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Backend</dt><dd>Async FastAPI service</dd></div>
+            <div><dt>Transport</dt><dd>WebSockets, bi-directional</dd></div>
+            <div><dt>Vision</dt><dd>OpenCV triggers</dd></div>
+            <div><dt>Language model</dt><dd>Local Ollama</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
 <section class="block" id="certifications">
   <div class="wrap">
-    <h2>Certifications</h2>
-    <div class="body">
+    <div class="sec-head reveal">
+      <div class="sec-title-wrap">
+        <span class="sec-num">04 / Credentials</span>
+        <h2>Certifications</h2>
+      </div>
+    </div>
+    <div class="timeline-list">
       <div class="item reveal">
         <h3>Introduction to IoT</h3>
         <p class="meta">Cisco Networking Academy, August 2026</p>
-        <a href="assets/certificates/IOT.pdf" target="_blank" rel="noopener noreferrer">View credential (PDF)</a>
+        <a href="assets/certificates/IOT.pdf" target="_blank" rel="noopener noreferrer">View credential (PDF) ↗</a>
       </div>
       <div class="item reveal">
         <h3>Microsoft Office Specialist: Word</h3>
         <p class="meta">Microsoft, verified on Credly, 2026</p>
-        <a href="assets/img/ms-badge.png" target="_blank" rel="noopener noreferrer">View badge</a>
+        <a href="assets/img/ms-badge.png" target="_blank" rel="noopener noreferrer">View badge ↗</a>
       </div>
       <div class="item reveal">
         <h3>Prompt Engineering for Generative AI</h3>
         <p class="meta">Vanderbilt University on Coursera, 2026</p>
-        <a href="assets/certificates/certificate.pdf" target="_blank" rel="noopener noreferrer">View certificate (PDF)</a>
+        <a href="assets/certificates/certificate.pdf" target="_blank" rel="noopener noreferrer">View certificate (PDF) ↗</a>
       </div>
     </div>
   </div>
@@ -396,32 +435,37 @@
 
 <section class="block" id="experience">
   <div class="wrap">
-    <h2>Experience</h2>
-    <div class="body">
+    <div class="sec-head reveal">
+      <div class="sec-title-wrap">
+        <span class="sec-num">05 / Background</span>
+        <h2>Experience &amp; Leadership</h2>
+      </div>
+    </div>
+    <div class="timeline-list">
       <div class="item reveal">
         <h3>Chief Leader</h3>
-        <p class="meta">Deltrove, Sep 2026 to present</p>
+        <p class="meta">Deltrove · Sep 2026 to present</p>
       </div>
       <div class="item reveal">
         <h3>IoT Engineering Intern</h3>
-        <p class="meta">Uno Telos Nigeria, Jul 2026 to Sep 2026</p>
+        <p class="meta">Uno Telos Nigeria · Jul 2026 to Sep 2026</p>
         <p>Deployed, configured and diagnosed remote telemetry across 12+ client facilities. Ran diagnostics on 20+ power monitoring nodes, reducing field signal faults by 30%, and wrote Python automation that cut manual diagnostic time by 95%.</p>
         <ul class="tags"><li>Python</li><li>Telemetry</li></ul>
-        <p style="margin-top:.75rem"><a href="assets/resume/recommendation-letter.pdf" target="_blank" rel="noopener noreferrer">View recommendation letter (PDF)</a></p>
+        <p style="margin-top:.85rem"><a href="assets/resume/recommendation-letter.pdf" target="_blank" rel="noopener noreferrer">View recommendation letter (PDF) ↗</a></p>
       </div>
       <div class="item reveal">
         <h3>Electrical Head and System Operator</h3>
-        <p class="meta">Technical Crew, Covenant University Chapel, Sep 2025 to present</p>
+        <p class="meta">Technical Crew, Covenant University Chapel · Sep 2025 to present</p>
         <p>Lead an 80+ member crew running high-voltage distribution, DMX routing and Avolites Titan console operation for broadcasts with 10,000+ attendees.</p>
       </div>
       <div class="item reveal">
         <h3>Data Operations Coordinator</h3>
-        <p class="meta">Technical Crew Service Unit, Sep 2024 to Jul 2025</p>
+        <p class="meta">Technical Crew Service Unit · Sep 2024 to Jul 2025</p>
         <p>Automated operational scheduling, credential tracking, and technical rostering for a 200+ member production department, reducing equipment scheduling conflicts by 40% and speeding shift handovers.</p>
       </div>
       <div class="item reveal">
         <h3>Head Football Coach</h3>
-        <p class="meta">Covenant University Athletics, Sep 2023 to present</p>
+        <p class="meta">Covenant University Athletics · Sep 2023 to present</p>
         <p>Led tactical training and squad conditioning to win the University Championship, and was named Coach of the Tournament.</p>
       </div>
     </div>
@@ -430,8 +474,13 @@
 
 <section class="block" id="activities">
   <div class="wrap">
-    <h2>Activities</h2>
-    <div class="body">
+    <div class="sec-head reveal">
+      <div class="sec-title-wrap">
+        <span class="sec-num">06 / Beyond the Lab</span>
+        <h2>Activities &amp; Interests</h2>
+      </div>
+    </div>
+    <div class="timeline-list">
       <div class="item reveal">
         <h3>Live stage lighting design and console mixing</h3>
         <p class="meta">Production and lighting</p>
@@ -466,15 +515,29 @@
 
 <section class="block" id="contact">
   <div class="wrap">
-    <h2>Contact</h2>
-    <div class="body">
-      <p>I am seeking Summer 2027 internships in Embedded Systems, Automotive Electronics, Power Electronics, and IoT Engineering (UK, Taiwan, Europe &amp; visa-sponsored roles). Email is the fastest way to reach me.</p>
-      <ul class="contact-list reveal">
-        <li><span>Email</span><a href="mailto:inventorfiyin.2022@gmail.com">inventorfiyin.2022@gmail.com</a></li>
-        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/akinyemi-fiyinfoluwa/" target="_blank" rel="noopener noreferrer">linkedin.com/in/akinyemi-fiyinfoluwa</a></li>
-        <li><span>GitHub</span><a href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">github.com/inventorfiyin</a></li>
-        <li><span>Instagram</span><a href="https://www.instagram.com/_.fiyin.ak._/" target="_blank" rel="noopener noreferrer">@_.fiyin.ak._</a></li>
-      </ul>
+    <div class="sec-head reveal">
+      <div class="sec-title-wrap">
+        <span class="sec-num">07 / Connect</span>
+        <h2>Get in Touch</h2>
+      </div>
+      <p class="sec-desc">Seeking Summer 2027 internships in Embedded Systems, Automotive Electronics, Power Electronics, and IoT Engineering.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div>
+        <ul class="contact-list reveal">
+          <li><span>Email</span><a href="mailto:inventorfiyin.2022@gmail.com">inventorfiyin.2022@gmail.com</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/akinyemi-fiyinfoluwa/" target="_blank" rel="noopener noreferrer">linkedin.com/in/akinyemi-fiyinfoluwa</a></li>
+          <li><span>GitHub</span><a href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">github.com/inventorfiyin</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/_.fiyin.ak._/" target="_blank" rel="noopener noreferrer">@_.fiyin.ak._</a></li>
+        </ul>
+        <div class="term reveal">
+          <p class="term-h">Terminal · Try help, skills, projects, resume, contact</p>
+          <div id="tout" aria-live="polite"></div>
+          <form id="tf"><label for="tin" class="sr">Command</label><span>:</span><input id="tin" autocomplete="off" spellcheck="false"></form>
+        </div>
+      </div>
+
       <form id="cf" class="cform reveal" novalidate>
         <h3>Send a message</h3>
         <div><label for="cn">Name</label><input id="cn" autocomplete="name"><p class="err" id="en" role="alert"></p></div>
@@ -484,11 +547,6 @@
         <button class="btn primary" type="submit">Send message</button>
         <p class="meta" id="cs" role="status" style="margin-top:.75rem">Your message goes straight to my inbox.</p>
       </form>
-      <div class="term reveal">
-        <p class="term-h">Terminal · Try help, skills, projects, resume, contact</p>
-        <div id="tout" aria-live="polite"></div>
-        <form id="tf"><label for="tin" class="sr">Command</label><span>:</span><input id="tin" autocomplete="off" spellcheck="false"></form>
-      </div>
     </div>
   </div>
 </section>

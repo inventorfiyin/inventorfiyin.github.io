@@ -3,6 +3,26 @@
   var btns = document.querySelectorAll(".filters button");
   var cards = document.querySelectorAll(".project");
   var countEl = document.getElementById("projectCount");
+  var progressEl = document.getElementById("scrollProgress");
+
+  // Apple-style top scroll progress bar
+  if (progressEl) {
+    window.addEventListener("scroll", function () {
+      var doc = document.documentElement;
+      var max = doc.scrollHeight - doc.clientHeight;
+      var pct = max > 0 ? (doc.scrollTop / max) * 100 : 0;
+      progressEl.style.width = pct.toFixed(2) + "%";
+    }, { passive: true });
+  }
+
+  // Linear-style mouse spotlight on project cards
+  cards.forEach(function (card) {
+    card.addEventListener("mousemove", function (e) {
+      var r = card.getBoundingClientRect();
+      card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+      card.style.setProperty("--my", (e.clientY - r.top) + "px");
+    });
+  });
 
   function updateCount(visible, total) {
     if (countEl) {
@@ -31,7 +51,7 @@
     });
   });
 
-  // Apple-style subtle scroll reveal
+  // Apple-style scroll reveal
   var reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     var io = new IntersectionObserver(function (entries) {
