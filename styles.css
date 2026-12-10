@@ -7,9 +7,9 @@
   --muted: #646460;
   --rule: #E4E4DF;
   --rule-strong: #CECEC7;
-  --accent: #184E3B;
-  --accent-ink: #0F3D2E;
-  --accent-soft: #EDF4F0;
+  --accent: #2347D9;
+  --accent-ink: #1B38B2;
+  --accent-soft: #EEF2FF;
   --copper: #9A5518;
   --copper-lt: #E3A672;
   --stage: #0B1612;
@@ -53,7 +53,7 @@ img, video { max-width: 100%; display: block; }
 a {
   color: var(--accent-ink);
   text-decoration: underline;
-  text-decoration-color: rgba(24, 78, 59, 0.3);
+  text-decoration-color: rgba(35, 71, 217, 0.3);
   text-underline-offset: 3px;
   transition: color 0.2s var(--ease-apple), text-decoration-color 0.2s var(--ease-apple);
 }
@@ -187,7 +187,7 @@ header.site nav a:hover { color: var(--ink); }
 .hero {
   padding: 4.5rem 0 4rem;
   border-bottom: 1px solid var(--rule);
-  background: radial-gradient(900px 420px at 82% 8%, rgba(24, 78, 59, 0.05), transparent 70%);
+  background: radial-gradient(900px 420px at 82% 8%, rgba(35, 71, 217, 0.05), transparent 70%);
 }
 .hero .wrap {
   display: grid;
@@ -459,7 +459,7 @@ h3 {
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--accent-ink);
-  border: 1px solid rgba(24, 78, 59, 0.18);
+  border: 1px solid rgba(35, 71, 217, 0.18);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
