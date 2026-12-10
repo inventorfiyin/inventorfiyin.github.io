@@ -2,13 +2,50 @@
   var EMAIL = "inventorfiyin.2022@gmail.com";
   var btns = document.querySelectorAll(".filters button");
   var cards = document.querySelectorAll(".project");
+  var countEl = document.getElementById("projectCount");
+
+  function updateCount(visible, total) {
+    if (countEl) {
+      countEl.textContent = "Showing " + visible + " of " + total;
+    }
+  }
+
+  updateCount(cards.length, cards.length);
+
   btns.forEach(function (b) {
     b.addEventListener("click", function () {
       var f = b.getAttribute("data-filter");
-      btns.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-      cards.forEach(function (c) { c.hidden = !(f === "All" || c.getAttribute("data-cat").split("|").indexOf(f) > -1); });
+      var visible = 0;
+      btns.forEach(function (x) {
+        x.setAttribute("aria-pressed", x === b ? "true" : "false");
+      });
+      cards.forEach(function (c) {
+        var show = f === "All" || c.getAttribute("data-cat").split("|").indexOf(f) > -1;
+        c.hidden = !show;
+        if (show) {
+          visible += 1;
+          c.classList.add("is-visible");
+        }
+      });
+      updateCount(visible, cards.length);
     });
   });
+
+  // Apple-style subtle scroll reveal
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("is-visible"); });
+  }
 
   // Contact form delivery. Paste your form service details here.
   //   Formspree:  endpoint "https://formspree.io/f/YOUR_FORM_ID", accessKey ""
@@ -31,14 +68,17 @@
     status.className = "meta";
     status.textContent = "The message could not be sent. Email me directly at ";
     var a = document.createElement("a");
-    a.href = "mailto:" + EMAIL; a.textContent = EMAIL;
+    a.href = "mailto:" + EMAIL;
+    a.textContent = EMAIL;
     status.appendChild(a);
     status.appendChild(document.createTextNode("."));
   }
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    var n = document.getElementById("cn").value.trim(), m = document.getElementById("ce").value.trim(), g = document.getElementById("cm").value.trim();
+    var n = document.getElementById("cn").value.trim();
+    var m = document.getElementById("ce").value.trim();
+    var g = document.getElementById("cm").value.trim();
     var en = n.length < 2 ? "Enter your name." : "";
     var ee = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m) ? "" : "Enter a valid email address, like name@example.com.";
     var em = g.length < 20 ? "Write at least 20 characters so I know what you need." : "";
@@ -47,7 +87,10 @@
     document.getElementById("em").textContent = em;
     if (en || ee || em) return;
 
-    if (document.getElementById("cw").value) { setStatus("Message sent. I will reply to " + m + ".", true); return; } // spam trap
+    if (document.getElementById("cw").value) {
+      setStatus("Message sent. I will reply to " + m + ".", true);
+      return;
+    }
 
     if (!FORM.endpoint) {
       setStatus("Your email app should open with the message filled in. If it does not, write to " + EMAIL + ".", false);
@@ -58,7 +101,8 @@
     var payload = { name: n, email: m, message: g, subject: "Portfolio message from " + n };
     if (FORM.accessKey) payload.access_key = FORM.accessKey;
 
-    sendBtn.disabled = true; sendBtn.textContent = "Sending";
+    sendBtn.disabled = true;
+    sendBtn.textContent = "Sending";
     setStatus("Sending your message.", false);
 
     fetch(FORM.endpoint, {
@@ -71,28 +115,43 @@
       if (ok) { form.reset(); setStatus("Message sent. I will reply to " + m + ".", true); }
       else failed();
     }).catch(failed).then(function () {
-      sendBtn.disabled = false; sendBtn.textContent = "Send message";
+      sendBtn.disabled = false;
+      sendBtn.textContent = "Send message";
     });
   });
 
-  var out = document.getElementById("tout"), inp = document.getElementById("tin");
-  function print(s, cls) { var d = document.createElement("div"); if (cls) d.className = cls; d.textContent = s; out.appendChild(d); out.scrollTop = out.scrollHeight; }
-  function list(sel) { return Array.prototype.map.call(document.querySelectorAll(sel), function (x) { return x.textContent; }); }
+  var out = document.getElementById("tout");
+  var inp = document.getElementById("tin");
+  function print(s, cls) {
+    var d = document.createElement("div");
+    if (cls) d.className = cls;
+    d.textContent = s;
+    out.appendChild(d);
+    out.scrollTop = out.scrollHeight;
+  }
+  function list(sel) {
+    return Array.prototype.map.call(document.querySelectorAll(sel), function (x) { return x.textContent; });
+  }
   var cmds = {
     help: function () { return "Commands: help, about, skills, projects, resume, contact, links, clear"; },
     about: function () { return "Akinyemi Fiyinfoluwa. B.Eng. EEE at Covenant University (2023-2028). Seeking Summer 2027 internships in Embedded Systems, Automotive & IoT."; },
-    skills: function () { return Array.prototype.map.call(document.querySelectorAll(".skills > div"), function (d) { return d.querySelector("h3").textContent + ": " + Array.prototype.map.call(d.querySelectorAll("li"), function (l) { return l.textContent; }).join(", "); }).join("\n"); },
+    skills: function () {
+      return Array.prototype.map.call(document.querySelectorAll(".skills > div"), function (d) {
+        return d.querySelector("h3").textContent + ": " + Array.prototype.map.call(d.querySelectorAll("li"), function (l) { return l.textContent; }).join(", ");
+      }).join("\n");
+    },
     projects: function () { return list(".project h3").join("\n"); },
     resume: function () { window.open("assets/resume/resume2.pdf", "_blank", "noopener"); return "Opening CV (assets/resume/resume2.pdf)..."; },
     contact: function () { return "Email: " + EMAIL + "\nLinkedIn: https://www.linkedin.com/in/akinyemi-fiyinfoluwa/"; },
     links: function () { return "GitHub: https://github.com/inventorfiyin/\nLinkedIn: https://www.linkedin.com/in/akinyemi-fiyinfoluwa/\nInstagram: https://www.instagram.com/_.fiyin.ak._/"; }
   };
   print("Type help to list commands.");
-  print("Welcome. I am Akinyemi Fiyinfoluwa, an embedded systems and hardware design engineer.");
-  print("Try: about, skills, projects, links");
+  print("Welcome. I am Akinyemi Fiyinfoluwa — Embedded Systems, Automotive & Software Engineer.");
+  print("Try: about, skills, projects, resume, links");
   document.getElementById("tf").addEventListener("submit", function (e) {
     e.preventDefault();
-    var c = inp.value.trim().toLowerCase(); inp.value = "";
+    var c = inp.value.trim().toLowerCase();
+    inp.value = "";
     if (!c) return;
     if (c === "clear") { out.innerHTML = ""; return; }
     print("$ " + c, "c");
