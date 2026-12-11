@@ -170,7 +170,7 @@
         <button type="button" data-filter="Software and automation" aria-pressed="false">Software and automation</button>
       </div>
       <div class="db-right">
-        <span class="db-count" id="projectCount">Showing 10 of 10</span>
+        <span class="db-count" id="projectCount">Showing 11 of 11</span>
       </div>
     </div>
 
@@ -191,6 +191,29 @@
             <div><dt>Telemetry</dt><dd>INA229-Q1 20-bit power monitor, 4-terminal 2 m&Omega; Kelvin shunt</dd></div>
             <div><dt>Thermal</dt><dd>4 ratiometric NTC thermal channels, hardware watchdog</dd></div>
             <div><dt>Bus</dt><dd>CAN-FD (ISO 11898) fault-safe load-control logic</dd></div>
+          </dl>
+        </details>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="item project reveal" data-cat="Software and automation|Embedded and firmware">
+        <div class="proj-thumb"><img src="assets/img/project-pulsegrid.jpg" width="960" height="540" alt="PulseGrid — Real-Time Power &amp; IoT Telemetry Engine SCADA dashboard preview" loading="lazy"></div>
+        <div class="proj-head">
+          <h3>PulseGrid: Real-Time Power &amp; IoT Telemetry Engine</h3>
+          <span class="badge">Built</span>
+        </div>
+        <p class="meta">Industrial IoT SCADA backend &amp; live oscilloscope</p>
+        <p>A C++20 and Python asyncio telemetry engine using a custom 32-byte CRC-16 binary protocol (~85% smaller than JSON). Ingests 17,800+ frames/sec with batched SQLite WAL writes, O(1) EWMA Z-score anomaly detection, a 3-second dead-node watchdog, and a WebSocket digital oscilloscope UI.</p>
+        <ul class="tags"><li>C++20</li><li>Python</li><li>Asyncio</li><li>SQLite WAL</li><li>WebSockets</li><li>CRC-16</li></ul>
+        <details>
+          <summary>Specs and architecture</summary>
+          <dl class="specs">
+            <div><dt>Protocol</dt><dd>32-byte binary frame with CRC-16 checksum &amp; ~85% cellular bandwidth savings</dd></div>
+            <div><dt>Throughput</dt><dd>17,800+ frames/sec via asyncio ingestion &amp; batched SQLite WAL writes</dd></div>
+            <div><dt>Detection</dt><dd>Hard trips (&ge;253 V / &le;195 V / &ge;32 A / &ge;75 &deg;C), EWMA Z-score, 3s watchdog</dd></div>
+            <div><dt>Fleet &amp; UI</dt><dd>C++20 virtual fleet (10–500 nodes) + live WebSocket oscilloscope with fault freeze</dd></div>
           </dl>
         </details>
         <div class="proj-links">
@@ -531,7 +554,7 @@
       <div>
         <ul class="contact-list reveal">
           <li><span>Email</span><a href="mailto:inventorfiyin.2022@gmail.com">inventorfiyin.2022@gmail.com</a></li>
-          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/akinyemi-fiyinfoluwa/" target="_blank" rel="noopener noreferrer">linkedin.com/in/akinyemi-fiyinfoluwa</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/fiyinfoluwa2007/" target="_blank" rel="noopener noreferrer">linkedin.com/in/fiyinfoluwa2007</a></li>
           <li><span>GitHub</span><a href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">github.com/inventorfiyin</a></li>
           <li><span>Instagram</span><a href="https://www.instagram.com/_.fiyin.ak._/" target="_blank" rel="noopener noreferrer">@_.fiyin.ak._</a></li>
         </ul>

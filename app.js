@@ -162,8 +162,8 @@
     },
     projects: function () { return list(".project h3").join("\n"); },
     resume: function () { window.open("assets/resume/resume2.pdf", "_blank", "noopener"); return "Opening CV (assets/resume/resume2.pdf)..."; },
-    contact: function () { return "Email: " + EMAIL + "\nLinkedIn: https://www.linkedin.com/in/akinyemi-fiyinfoluwa/"; },
-    links: function () { return "GitHub: https://github.com/inventorfiyin/\nLinkedIn: https://www.linkedin.com/in/akinyemi-fiyinfoluwa/\nInstagram: https://www.instagram.com/_.fiyin.ak._/"; }
+    contact: function () { return "Email: " + EMAIL + "\nLinkedIn: https://www.linkedin.com/in/fiyinfoluwa2007/"; },
+    links: function () { return "GitHub: https://github.com/inventorfiyin/\nLinkedIn: https://www.linkedin.com/in/fiyinfoluwa2007/\nInstagram: https://www.instagram.com/_.fiyin.ak._/"; }
   };
   print("Type help to list commands.");
   print("Welcome. I am Akinyemi Fiyinfoluwa — Embedded Systems, Automotive & Software Engineer.");
