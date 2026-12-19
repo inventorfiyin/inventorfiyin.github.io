@@ -32,6 +32,8 @@
 
   updateCount(cards.length, cards.length);
 
+  var groups = document.querySelectorAll(".proj-group");
+
   btns.forEach(function (b) {
     b.addEventListener("click", function () {
       var f = b.getAttribute("data-filter");
@@ -46,6 +48,10 @@
           visible += 1;
           c.classList.add("is-visible");
         }
+      });
+      groups.forEach(function (g) {
+        var hasVisible = g.querySelectorAll(".project:not([hidden])").length > 0;
+        g.hidden = !hasVisible;
       });
       updateCount(visible, cards.length);
     });
