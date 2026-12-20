@@ -188,4 +188,85 @@
       print(Object.prototype.hasOwnProperty.call(cmds, c) ? cmds[c]() : "command not found: " + c + ". Type help.");
     });
   }
+
+  // Toast helper & one-click email copy
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove("show");
+    }, 2200);
+  }
+
+  var copyBtn = document.getElementById("copyEmailBtn");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(EMAIL).then(function () {
+          showToast("Copied " + EMAIL);
+        });
+      } else {
+        showToast(EMAIL);
+      }
+    });
+  }
+
+  // Linear-style Cmd+K Command Palette
+  var cmdkBtn = document.getElementById("cmdkBtn");
+  var cmdkBackdrop = document.getElementById("cmdkBackdrop");
+  var cmdkInput = document.getElementById("cmdkInput");
+  var cmdkList = document.getElementById("cmdkList");
+  if (cmdkBackdrop && cmdkInput && cmdkList) {
+    var items = Array.prototype.slice.call(cmdkList.querySelectorAll(".cmdk-item"));
+
+    function openCmdk() {
+      cmdkBackdrop.classList.add("open");
+      cmdkInput.value = "";
+      items.forEach(function (it) { it.hidden = false; });
+      setTimeout(function () { cmdkInput.focus(); }, 30);
+    }
+    function closeCmdk() {
+      cmdkBackdrop.classList.remove("open");
+    }
+
+    if (cmdkBtn) {
+      cmdkBtn.addEventListener("click", openCmdk);
+    }
+    cmdkBackdrop.addEventListener("click", function (e) {
+      if (e.target === cmdkBackdrop) closeCmdk();
+    });
+    document.addEventListener("keydown", function (e) {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        if (cmdkBackdrop.classList.contains("open")) closeCmdk();
+        else openCmdk();
+      } else if (e.key === "Escape" && cmdkBackdrop.classList.contains("open")) {
+        closeCmdk();
+      }
+    });
+    cmdkInput.addEventListener("input", function () {
+      var q = cmdkInput.value.trim().toLowerCase();
+      items.forEach(function (it) {
+        it.hidden = q && it.textContent.toLowerCase().indexOf(q) === -1;
+      });
+    });
+    items.forEach(function (it) {
+      it.addEventListener("click", function () {
+        if (it.getAttribute("data-action") === "copy-email") {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(EMAIL).then(function () {
+              showToast("Copied " + EMAIL);
+            });
+          } else {
+            showToast(EMAIL);
+          }
+        }
+        closeCmdk();
+      });
+    });
+  }
 })();

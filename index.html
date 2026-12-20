@@ -30,6 +30,7 @@
         <li><a href="lighting.html">Lighting</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="assets/resume/resume2.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><button type="button" class="cmdk-btn" id="cmdkBtn" aria-label="Open quick jump menu">Quick Jump <kbd>⌘K</kbd></button></li>
       </ul>
     </nav>
   </div>
@@ -53,6 +54,10 @@
       </div>
       <div class="hero-media hero-stagger d3">
         <img src="assets/img/profile.jpg" width="480" height="600" alt="Portrait of Akinyemi Fiyinfoluwa">
+        <div class="hero-caption">
+          <span>6.67° N, 3.16° E · Ota / Lagos</span>
+          <span>● Summer 2027</span>
+        </div>
       </div>
     </div>
 
@@ -350,7 +355,7 @@
     <div class="contact-grid">
       <div>
         <ul class="contact-list reveal">
-          <li><span>Email</span><a href="mailto:inventorfiyin.2022@gmail.com">inventorfiyin.2022@gmail.com</a></li>
+          <li><span>Email</span><span><a href="mailto:inventorfiyin.2022@gmail.com">inventorfiyin.2022@gmail.com</a> <button type="button" class="proj-link" id="copyEmailBtn" style="margin-left:.5rem;padding:.18rem .5rem;">Copy</button></span></li>
           <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/fiyinfoluwa2007/" target="_blank" rel="noopener noreferrer">linkedin.com/in/fiyinfoluwa2007</a></li>
           <li><span>GitHub</span><a href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">github.com/inventorfiyin</a></li>
           <li><span>Instagram</span><a href="https://www.instagram.com/_.fiyin.ak._/" target="_blank" rel="noopener noreferrer">@_.fiyin.ak._</a></li>
@@ -385,6 +390,24 @@
     </ul>
   </div>
 </footer>
+<div class="cmdk-backdrop" id="cmdkBackdrop" role="dialog" aria-modal="true" aria-label="Quick navigation">
+  <div class="cmdk-modal">
+    <div class="cmdk-input-wrap">
+      <span>&gt;</span>
+      <input id="cmdkInput" type="text" placeholder="Type a command or destination..." autocomplete="off" spellcheck="false">
+    </div>
+    <div class="cmdk-list" id="cmdkList">
+      <a class="cmdk-item" href="projects.html"><span>Explore All 13 Projects</span><small>Archive</small></a>
+      <a class="cmdk-item" href="projects.html#personal"><span>Personal Builds (Okiki &amp; Eagles FC)</span><small>Personal</small></a>
+      <a class="cmdk-item" href="assets/resume/resume2.pdf" target="_blank" rel="noopener noreferrer"><span>Download CV / Resume (PDF)</span><small>PDF</small></a>
+      <a class="cmdk-item" href="lighting.html"><span>Stage Lighting &amp; Console Gallery</span><small>Gallery</small></a>
+      <button type="button" class="cmdk-item" data-action="copy-email"><span>Copy Email Address</span><small>inventorfiyin.2022@gmail.com</small></button>
+      <a class="cmdk-item" href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer"><span>Open GitHub Profile</span><small>External ↗</small></a>
+      <a class="cmdk-item" href="https://www.linkedin.com/in/fiyinfoluwa2007/" target="_blank" rel="noopener noreferrer"><span>Open LinkedIn Profile</span><small>External ↗</small></a>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="app.js"></script>
 </body>
 </html>
