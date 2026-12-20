@@ -162,74 +162,46 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-title-wrap">
-        <span class="sec-num">03 / Flagship Work</span>
-        <h2>Selected Projects</h2>
+        <span class="sec-num">03 / Engineering Portfolio</span>
+        <h2>Projects &amp; Case Studies</h2>
       </div>
-      <p class="sec-desc">Four core builds across hardware, IoT telemetry, and AI automation. Open the full archive for all 13 projects and personal apps.</p>
+      <p class="sec-desc">All hardware boards, IoT telemetry engines, commercial apps, and personal tools live in a dedicated portfolio archive with full architecture, specs, and GitHub links.</p>
     </div>
 
-    <div class="project-grid">
-      <article class="item project reveal">
-        <div class="proj-head">
-          <h3>BusGuard: DC-Bus Telemetry &amp; Protection Node</h3>
-          <span class="badge flagship">Flagship · KiCad</span>
+    <div class="portal-list reveal">
+      <a class="portal-row" href="projects.html">
+        <div class="portal-row-main">
+          <span class="portal-row-title">01 · Hardware, PCB &amp; Embedded Systems</span>
+          <span class="portal-row-sub">BusGuard (STM32G4 / KiCad), CU-PowerSentry, Industrial Fuel Telemetry, Automotive CAN-FD Node</span>
         </div>
-        <p class="meta">Automotive &amp; power electronics</p>
-        <p>9–36 V, 10 A smart DC feeder protection node on STM32G474RET6 with CAN-FD, LM74700-Q1 ideal-diode blocking, and 20-bit Kelvin-sensed power monitoring.</p>
-        <ul class="tags"><li>STM32G4</li><li>KiCad</li><li>INA229-Q1</li><li>CAN-FD</li></ul>
-        <div class="proj-links">
-          <a class="proj-link live" href="https://www.pcbway.com/project/shareproject/BusGuard_9_36V_DC_Feeder_Protection_20_Bit_Telemetry_Node_Isolated_CAN_FD_033420f4.html" target="_blank" rel="noopener noreferrer">PCBWay Project ↗</a>
-          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <span class="portal-row-meta">4 Builds · Open ↗</span>
+      </a>
+      <a class="portal-row" href="projects.html">
+        <div class="portal-row-main">
+          <span class="portal-row-title">02 · IoT, Telemetry &amp; Systems Software</span>
+          <span class="portal-row-sub">PulseGrid SCADA Engine (17.8k fps), Autonomous Vehicle SoC Sim, Art-Net/CAN Bridge, Threat Scanner, N.O.V.A.</span>
         </div>
-      </article>
-
-      <article class="item project reveal">
-        <div class="proj-thumb"><img src="assets/img/project-pulsegrid.jpg" width="960" height="540" alt="PulseGrid — Real-Time Power &amp; IoT Telemetry Engine SCADA dashboard preview" loading="lazy"></div>
-        <div class="proj-head">
-          <h3>PulseGrid: Power &amp; IoT Telemetry Engine</h3>
-          <span class="badge">Built</span>
+        <span class="portal-row-meta">5 Builds · Open ↗</span>
+      </a>
+      <a class="portal-row" href="projects.html">
+        <div class="portal-row-main">
+          <span class="portal-row-title">03 · Commercial &amp; AI Web Products</span>
+          <span class="portal-row-sub">Abundant Pleasure Wholesale Portal (Vercel) &amp; InternPilot AI CV Tailoring Bot (Streamlit)</span>
         </div>
-        <p class="meta">SCADA backend &amp; live oscilloscope</p>
-        <p>C++20 and Python asyncio engine using a 32-byte CRC-16 protocol. Ingests 17,800+ frames/sec into SQLite WAL with EWMA Z-score anomaly detection and a WebSocket oscilloscope.</p>
-        <ul class="tags"><li>C++20</li><li>Python</li><li>Asyncio</li><li>WebSockets</li></ul>
-        <div class="proj-links">
-          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <span class="portal-row-meta">2 Live Apps · Open ↗</span>
+      </a>
+      <a class="portal-row" href="projects.html#personal">
+        <div class="portal-row-main">
+          <span class="portal-row-title">04 · Personal Projects — Built for Myself</span>
+          <span class="portal-row-sub">Okiki Schedule &amp; Resolution Planner and Eagles FC HQ Club Operations Portal</span>
         </div>
-      </article>
-
-      <article class="item project reveal">
-        <div class="proj-thumb"><img src="assets/img/project1.png" width="960" height="540" alt="Power Sentry Smart Plug (CU-PowerSentry) preview" loading="lazy"></div>
-        <div class="proj-head">
-          <h3>CU-PowerSentry: Smart Energy Telemetry</h3>
-          <span class="badge">Built</span>
-        </div>
-        <p class="meta">Embedded hardware &amp; IoT</p>
-        <p>ESP32 smart plug on a custom 2-layer KiCad PCB that measures 230V AC mains voltage and current in real time and trips automatically on over-current.</p>
-        <ul class="tags"><li>ESP32</li><li>KiCad</li><li>C++</li><li>FreeCAD</li></ul>
-        <div class="proj-links">
-          <a class="proj-link" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </div>
-      </article>
-
-      <article class="item project reveal">
-        <div class="proj-thumb"><img src="assets/img/project-internpilot.jpg" width="960" height="540" alt="InternPilot AI — Internship Discovery &amp; CV Tailoring Bot UI preview" loading="lazy"></div>
-        <div class="proj-head">
-          <h3>InternPilot AI — CV Tailoring &amp; Outreach Bot</h3>
-          <span class="badge">Live</span>
-        </div>
-        <p class="meta">AI automation &amp; career workflow</p>
-        <p>Multi-user Streamlit app that scrapes Greenhouse, Lever, and Ashby boards, scores match likelihood with Gemini AI, tailors ATS CVs, and sends outreach.</p>
-        <ul class="tags"><li>Python</li><li>Streamlit</li><li>Gemini AI</li><li>ATS Engine</li></ul>
-        <div class="proj-links">
-          <a class="proj-link live" href="https://internpilot-ai.streamlit.app/" target="_blank" rel="noopener noreferrer">Live App (Streamlit) ↗</a>
-          <a class="proj-link" href="https://github.com/inventorfiyin/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </div>
-      </article>
+        <span class="portal-row-meta">2 Personal · Open ↗</span>
+      </a>
     </div>
 
-    <div class="actions reveal" style="margin-top:2rem;display:flex;gap:.75rem;flex-wrap:wrap;">
-      <a class="btn primary" href="projects.html">View All 13 Projects →</a>
-      <a class="btn" href="projects.html#personal">Personal Builds (Okiki Planner &amp; Eagles FC) →</a>
+    <div class="actions reveal" style="margin-top:1.75rem;display:flex;gap:.75rem;flex-wrap:wrap;">
+      <a class="btn primary" href="projects.html">Open Full Projects Portfolio (13) →</a>
+      <a class="btn" href="https://github.com/inventorfiyin?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub Repositories ↗</a>
     </div>
   </div>
 </section>
