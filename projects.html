@@ -52,7 +52,7 @@
         <button type="button" data-filter="Personal" aria-pressed="false">Personal Builds</button>
       </div>
       <div class="db-right">
-        <span class="db-count" id="projectCount">Showing 13 of 13</span>
+        <span class="db-count" id="projectCount">Showing 14 of 14</span>
       </div>
     </div>
 
@@ -154,9 +154,31 @@
     <div class="proj-group">
       <div class="proj-group-head reveal">
         <h3>02 · IoT, Telemetry &amp; Systems Software</h3>
-        <span class="proj-group-count">5 Builds</span>
+        <span class="proj-group-count">6 Builds</span>
       </div>
       <div class="project-grid">
+        <article class="item project reveal" data-cat="IoT & Systems">
+          <div class="proj-thumb"><img src="assets/img/project-kiaudit.jpg" width="960" height="540" alt="KiAudit Studio — KiCad Schematic &amp; BOM Auditor UI preview" loading="lazy"></div>
+          <div class="proj-head">
+            <h3>KiAudit Studio: KiCad Schematic &amp; BOM Auditor</h3>
+            <span class="badge">Built</span>
+          </div>
+          <p class="meta">EDA automation &amp; hardware verification</p>
+          <p>Python S-expression KiCad schematic parser and circuit-graph auditor that runs hardware disaster &amp; analog rules, checks BOMs and PDF datasheets, and exports HTML/PDF audit reports via CLI or web UI.</p>
+          <ul class="tags"><li>Python 3.12</li><li>KiCad S-Expr</li><li>pypdf</li><li>ReportLab</li></ul>
+          <details>
+            <summary>Specs and architecture</summary>
+            <dl class="specs">
+              <div><dt>Parser</dt><dd>Custom S-expression (.kicad_sch) parser &amp; netlist circuit-graph builder</dd></div>
+              <div><dt>Rule Engine</dt><dd>Hardware disaster rules, analog sanity checks, BOM &amp; datasheet audit</dd></div>
+              <div><dt>Delivery</dt><dd>Web Studio UI + CLI exporting HTML &amp; PDF audit reports (Docker ready)</dd></div>
+            </dl>
+          </details>
+          <div class="proj-links">
+            <a class="proj-link" href="https://github.com/inventorfiyin/kiaudit" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+          </div>
+        </article>
+
         <article class="item project reveal" data-cat="IoT & Systems">
           <div class="proj-thumb"><img src="assets/img/project-pulsegrid.jpg" width="960" height="540" alt="PulseGrid — Real-Time Power &amp; IoT Telemetry Engine SCADA dashboard preview" loading="lazy"></div>
           <div class="proj-head">
