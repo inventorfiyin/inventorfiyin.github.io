@@ -77,7 +77,10 @@
   //   Formspree:  endpoint "https://formspree.io/f/YOUR_FORM_ID", accessKey ""
   //   Web3Forms:  endpoint "https://api.web3forms.com/submit", accessKey "YOUR_PUBLIC_ACCESS_KEY"
   // While endpoint is empty, the form falls back to opening the visitor's email app.
-  var FORM = { endpoint: "", accessKey: "" };
+  var FORM = {
+    endpoint: "https://api.web3forms.com/submit",
+    accessKey: "82de51bc-f78a-42fc-bee2-d4c1796e4aa9"
+  };
 
   var form = document.getElementById("cf");
   var status = document.getElementById("cs");
